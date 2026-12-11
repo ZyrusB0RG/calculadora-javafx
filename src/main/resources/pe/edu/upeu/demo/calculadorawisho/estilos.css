@@ -1,0 +1,35 @@
+.fondo {
+    -fx-background-color: #202020;
+}
+
+.pantalla {
+    -fx-text-fill: white;
+    -fx-font-size: 40px;
+    -fx-font-weight: bold;
+    -fx-padding: 30 10 10 10;
+}
+
+.button {
+    -fx-background-color: #323232;
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-background-radius: 5;
+}
+.button:hover {
+    -fx-background-color: #3d3d3d;
+}
+
+.numero {
+    -fx-background-color: #3b3b3b;
+}
+.numero:hover {
+    -fx-background-color: #464646;
+}
+
+.igual {
+    -fx-background-color: #4cc2ff;
+    -fx-text-fill: black;
+}
+.igual:hover {
+    -fx-background-color: #6fd0ff;
+}

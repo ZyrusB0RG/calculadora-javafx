@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" styleClass="fondo" stylesheets="@estilos.css"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="pe.edu.upeu.demo.calculadorawisho.HelloController">
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10"/>
+    </padding>
+
+    <!-- Pantalla -->
+    <Label fx:id="lblPantalla" text="0" styleClass="pantalla"
+           maxWidth="Infinity" alignment="CENTER_RIGHT"/>
+
+    <!-- Botones -->
+    <GridPane fx:id="grid" hgap="4" vgap="4" VBox.vgrow="ALWAYS">
+        <columnConstraints>
+            <ColumnConstraints percentWidth="25"/>
+            <ColumnConstraints percentWidth="25"/>
+            <ColumnConstraints percentWidth="25"/>
+            <ColumnConstraints percentWidth="25"/>
+        </columnConstraints>
+        <rowConstraints>
+            <RowConstraints percentHeight="20"/>
+            <RowConstraints percentHeight="20"/>
+            <RowConstraints percentHeight="20"/>
+            <RowConstraints percentHeight="20"/>
+            <RowConstraints percentHeight="20"/>
+        </rowConstraints>
+
+        <!-- Fila 0 -->
+        <Button text="CE" onAction="#handleCE"       GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+        <Button text="C"  onAction="#handleLimpiar"  GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+        <Button text="⌫"  onAction="#handleBorrar"   GridPane.columnIndex="2" GridPane.rowIndex="0"/>
+        <Button text="÷"  onAction="#handleOperador" GridPane.columnIndex="3" GridPane.rowIndex="0"/>
+
+        <!-- Fila 1 -->
+        <Button text="7" onAction="#handleNumero"   styleClass="numero" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+        <Button text="8" onAction="#handleNumero"   styleClass="numero" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+        <Button text="9" onAction="#handleNumero"   styleClass="numero" GridPane.columnIndex="2" GridPane.rowIndex="1"/>
+        <Button text="×" onAction="#handleOperador" GridPane.columnIndex="3" GridPane.rowIndex="1"/>
+
+        <!-- Fila 2 -->
+        <Button text="4" onAction="#handleNumero"   styleClass="numero" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+        <Button text="5" onAction="#handleNumero"   styleClass="numero" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+        <Button text="6" onAction="#handleNumero"   styleClass="numero" GridPane.columnIndex="2" GridPane.rowIndex="2"/>
+        <Button text="−" onAction="#handleOperador" GridPane.columnIndex="3" GridPane.rowIndex="2"/>
+
+        <!-- Fila 3 -->
+        <Button text="1" onAction="#handleNumero"   styleClass="numero" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+        <Button text="2" onAction="#handleNumero"   styleClass="numero" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+        <Button text="3" onAction="#handleNumero"   styleClass="numero" GridPane.columnIndex="2" GridPane.rowIndex="3"/>
+        <Button text="+" onAction="#handleOperador" GridPane.columnIndex="3" GridPane.rowIndex="3"/>
+
+        <!-- Fila 4 -->
+        <Button text="±" onAction="#handleCambiarSigno" styleClass="numero" GridPane.columnIndex="0" GridPane.rowIndex="4"/>
+        <Button text="0" onAction="#handleNumero"       styleClass="numero" GridPane.columnIndex="1" GridPane.rowIndex="4"/>
+        <Button text="." onAction="#handlePunto"        styleClass="numero" GridPane.columnIndex="2" GridPane.rowIndex="4"/>
+        <Button text="=" onAction="#handleIgual"        styleClass="igual"  GridPane.columnIndex="3" GridPane.rowIndex="4"/>
+    </GridPane>
+</VBox>
